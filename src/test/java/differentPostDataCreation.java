@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 
 
 public class differentPostDataCreation {
-    @Test
+    
 	void LearningHashMap() {
 		//HashMaps
 		//Create object using HashMap class
@@ -45,6 +45,25 @@ public class differentPostDataCreation {
     	         .log().all();
     	      
     	      
+    }
+    
+    //POJO-Class to create the data for post req
+    void LearningPojoClass() {
+    	  pojo_postDataCreation data23 = new pojo_postDataCreation();
+    	  data23.setUserId(35);
+    	  data23.setId(21);
+    	  data23.setTitle("using POJO class to create post req data");
+    	  data23.setBody("Learning pojo method to create data");
+
+	      given()
+	        .contentType("application/json")
+	        .body(data23.toString())
+	      .when()
+	        .post("https://jsonplaceholder.typicode.com/posts")
+	      .then()
+	         .statusCode(201)
+	         .log().all();
+    	  
     }
     
 

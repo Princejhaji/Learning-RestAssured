@@ -1,16 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-24T11:26:37 IST" name="Default suite" finished-at="2026-06-24T11:26:40 IST" duration-ms="2389">
+  <suite started-at="2026-06-24T14:35:18 IST" name="Default suite" finished-at="2026-06-24T14:35:27 IST" duration-ms="8583">
     <groups>
     </groups>
-    <test started-at="2026-06-24T11:26:37 IST" name="Default test" finished-at="2026-06-24T11:26:40 IST" duration-ms="2389">
+    <test started-at="2026-06-24T14:35:18 IST" name="Default test" finished-at="2026-06-24T14:35:27 IST" duration-ms="8583">
       <class name="HttpRequest">
-        <test-method signature="getList()[pri:0, instance:HttpRequest@1283bb96]" started-at="2026-06-24T11:26:38 IST" name="getList" finished-at="2026-06-24T11:26:40 IST" duration-ms="2346" status="PASS">
+        <test-method signature="getList()[pri:0, instance:HttpRequest@2d10e0b1]" started-at="2026-06-24T14:35:19 IST" name="getList" finished-at="2026-06-24T14:35:23 IST" duration-ms="4947" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getList -->
+        <test-method signature="handlingParameters()[pri:0, instance:HttpRequest@2d10e0b1]" started-at="2026-06-24T14:35:23 IST" name="handlingParameters" finished-at="2026-06-24T14:35:24 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handlingParameters -->
+        <test-method signature="postList()[pri:0, instance:HttpRequest@2d10e0b1]" started-at="2026-06-24T14:35:24 IST" name="postList" finished-at="2026-06-24T14:35:26 IST" duration-ms="2310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postList -->
+        <test-method signature="storingCookies()[pri:0, instance:HttpRequest@2d10e0b1]" started-at="2026-06-24T14:35:26 IST" name="storingCookies" finished-at="2026-06-24T14:35:26 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- storingCookies -->
+        <test-method signature="updateList()[pri:0, instance:HttpRequest@2d10e0b1]" started-at="2026-06-24T14:35:26 IST" name="updateList" finished-at="2026-06-24T14:35:27 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateList -->
       </class> <!-- HttpRequest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
